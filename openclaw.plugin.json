@@ -1,0 +1,26 @@
+{
+  "id": "request-permission",
+  "name": "Request Permission",
+  "description": "权限审批工具 - Agent 主动申请权限执行敏感操作",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "approvalTimeout": {
+        "type": "number",
+        "description": "审批超时时间（秒），默认 300 秒",
+        "default": 300
+      },
+      "autoApprovePatterns": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "自动批准的正则表达式模式列表"
+      },
+      "webhookUrl": {
+        "type": "string",
+        "description": "外部审批程序接口地址",
+        "default": "http://localhost:5000/api/approve"
+      }
+    },
+    "additionalProperties": false
+  }
+}

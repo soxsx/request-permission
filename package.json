@@ -1,0 +1,11 @@
+{
+  "name": "@alice-lily/request-permission",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.15"
+  },
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  }
+}
